@@ -1,0 +1,3 @@
+Welcome to the ALIBABA-CLUSTER-TRACE-GPU-2022 wiki!
+
+The research is to find the appropriate dataset for preparing an environment-friendly and sustainable system with the operation management of an organization. Thus this paper develops the concept of the application of machine learning and other technologies to maintain SDG goals with increasing the sustainability of the organization. Data analytics is important in managing the data set and directly helps in the optimization of the performance of the business. Implementing a proper business model helps the different companies help to reduce costs of the different companies and also helps in identifying the different ways in doing effective business and creating a maximum store of data in the case of larger amounts.
